@@ -1,5 +1,4 @@
-cosecha_cafe/build/
-cosecha_cafe/.dart_tool/
-*.apk
-CosechaCafe.apk
-Guia_instalacion_Cosecha_Cafe.pdf
+CosechaPescado/build/
+CosechaPescado/.dart_tool/
+CosechaPescado/.idea/
+CosechaPescado/ios/Flutter/ephemeral/
