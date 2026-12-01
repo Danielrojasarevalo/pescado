@@ -1,0 +1,9 @@
+dev.fluttercommunity.plus.share.share_plus-main-0 /home/daniel/.pub-cache/hosted/pub.dev/share_plus-13.3.1/android/src/main/res
+dev.fluttercommunity.plus.share.share_plus-release-1 /home/daniel/.pub-cache/hosted/pub.dev/share_plus-13.3.1/android/src/release/res
+dev.fluttercommunity.plus.share.share_plus-pngs-2 /home/daniel/Documentos/celular pescado/CosechaPescado/build/share_plus/generated/res/pngs/release
+dev.fluttercommunity.plus.share.share_plus-updated_navigation_xml-3 /home/daniel/Documentos/celular pescado/CosechaPescado/build/share_plus/generated/updated_navigation_xml/release
+dev.fluttercommunity.plus.share.share_plus-mergeReleaseResources-4 /home/daniel/Documentos/celular pescado/CosechaPescado/build/share_plus/intermediates/incremental/release/mergeReleaseResources/merged.dir
+dev.fluttercommunity.plus.share.share_plus-mergeReleaseResources-5 /home/daniel/Documentos/celular pescado/CosechaPescado/build/share_plus/intermediates/incremental/release/mergeReleaseResources/stripped.dir
+dev.fluttercommunity.plus.share.share_plus-release-6 /home/daniel/Documentos/celular pescado/CosechaPescado/build/share_plus/intermediates/merged_res/release/mergeReleaseResources
+dev.fluttercommunity.plus.share.share_plus-release-7 /home/daniel/Documentos/celular pescado/CosechaPescado/build/share_plus/intermediates/packaged_res/release/packageReleaseResources
+gradleHome-0 /home/daniel/.gradle
