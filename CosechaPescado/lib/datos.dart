@@ -7,11 +7,10 @@ import 'package:shared_preferences/shared_preferences.dart';
 class Trabajador {
   final String id;
   String nombre;
-  String cedula;
 
-  Trabajador({required this.id, required this.nombre, required this.cedula});
+  Trabajador({required this.id, required this.nombre});
 
-  Map<String, dynamic> toJson() => {'id': id, 'nombre': nombre, 'cedula': cedula};
+  Map<String, dynamic> toJson() => {'id': id, 'nombre': nombre;
 
   factory Trabajador.fromJson(Map<String, dynamic> j) =>
       Trabajador(id: j['id'], nombre: j['nombre'], cedula: j['cedula']);
