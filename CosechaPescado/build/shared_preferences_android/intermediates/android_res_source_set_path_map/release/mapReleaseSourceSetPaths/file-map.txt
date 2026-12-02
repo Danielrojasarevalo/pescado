@@ -1,9 +1,0 @@
-io.flutter.plugins.sharedpreferences.shared_preferences_android-main-0 /home/daniel/.pub-cache/hosted/pub.dev/shared_preferences_android-2.5.5/android/src/main/res
-io.flutter.plugins.sharedpreferences.shared_preferences_android-release-1 /home/daniel/.pub-cache/hosted/pub.dev/shared_preferences_android-2.5.5/android/src/release/res
-io.flutter.plugins.sharedpreferences.shared_preferences_android-pngs-2 /home/daniel/Documentos/celular pescado/CosechaPescado/build/shared_preferences_android/generated/res/pngs/release
-io.flutter.plugins.sharedpreferences.shared_preferences_android-updated_navigation_xml-3 /home/daniel/Documentos/celular pescado/CosechaPescado/build/shared_preferences_android/generated/updated_navigation_xml/release
-io.flutter.plugins.sharedpreferences.shared_preferences_android-mergeReleaseResources-4 /home/daniel/Documentos/celular pescado/CosechaPescado/build/shared_preferences_android/intermediates/incremental/release/mergeReleaseResources/merged.dir
-io.flutter.plugins.sharedpreferences.shared_preferences_android-mergeReleaseResources-5 /home/daniel/Documentos/celular pescado/CosechaPescado/build/shared_preferences_android/intermediates/incremental/release/mergeReleaseResources/stripped.dir
-io.flutter.plugins.sharedpreferences.shared_preferences_android-release-6 /home/daniel/Documentos/celular pescado/CosechaPescado/build/shared_preferences_android/intermediates/merged_res/release/mergeReleaseResources
-io.flutter.plugins.sharedpreferences.shared_preferences_android-release-7 /home/daniel/Documentos/celular pescado/CosechaPescado/build/shared_preferences_android/intermediates/packaged_res/release/packageReleaseResources
-gradleHome-0 /home/daniel/.gradle
